@@ -1,0 +1,16 @@
+{
+  "fingerprint": "79c80ff721",
+  "design_fingerprint": "e4b6284127",
+  "git_commit": "00fd107+dirty",
+  "best_hp": {
+    "BiLSTM": {
+      "lookback": 24,
+      "hidden": 64,
+      "dropout": 0.2,
+      "lr": 0.001
+    }
+  },
+  "arima_order": null,
+  "run_dir": "D:\\DOWNLOADS\\We, I-tech\\GITHUB NEW\\results\\2_them_chi_bao_ky_thuat\\run_e4b6284127",
+  "started": "2026-12-06 09:57:06"
+}

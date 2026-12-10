@@ -1,0 +1,3 @@
+﻿model,label,mae,da,dmae_vs_bilstm_pct,dmae_vs_naive_pct,dm_p_vs_bilstm,dm_p_vs_naive,windows_won_vs_bilstm,windows_total,result_vs_bilstm,result_vs_naive
+LightGBM,LightGBM,2.176589660317302,61.26984126984128,0.7706753649366178,4.874729787251551,0.0784090708850648,6.04466634466471e-14,2,4,Fail,Pass
+RandomForest,Random Forest,2.188700884652376,60.60770975056689,0.21853242629105477,4.345423088572672,0.7128298617853354,7.128708497743713e-19,2,4,Fail,Pass
